@@ -59,7 +59,6 @@ do_not_version/
 /temporal.db
 /ui/desktop/src/bin/goose-scheduler-executor
 /ui/desktop/src/bin/goose
-/.env
 
 /working_dir
 
@@ -72,3 +71,4 @@ result
 
 # Goose self-test artifacts
 gooseselftest/
+config.bat
